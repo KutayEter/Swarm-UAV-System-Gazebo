@@ -1,0 +1,10 @@
+ros-noetic-ros-base
+ros-noetic-rospy
+ros-noetic-std-msgs
+ros-noetic-sensor-msgs
+ros-noetic-geometry-msgs
+ros-noetic-gazebo-msgs
+ros-noetic-cv-bridge
+ros-noetic-image-transport
+python3-rosdep
+python3-catkin-tools

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.bag
+*.bag.active
+*.bak
+.vscode/
+.idea/
+.DS_Store
+build/
+devel/
+install/
+logs/
